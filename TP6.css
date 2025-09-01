@@ -1,0 +1,51 @@
+body {
+   background-color: #a8d0e6; /* azul suave más visible */
+    margin: 0;
+    padding: 20px;
+   
+    color: #111; 
+}
+
+
+h1, h2 {
+    color: #0d3b66;
+    
+}
+
+form, select, input, textarea {
+    background-color: transparent; 
+    border: 1px solid #ff0909;
+    margin-bottom: 12px;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+
+button {
+    padding: 10px 15px;
+    border-radius: 8px;
+    border: none;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+button.primary {
+    background-color: #0d3b66;
+    color: #ed1919;
+}
+
+button.ghost {
+    background-color: transparent;
+    border: 1px solid #0d3b66;
+    color: #0d3b66;
+}
+h3{
+    font-size: 16px;
+}
+i{
+font-size: 25px;
+}
+
+
+
+
